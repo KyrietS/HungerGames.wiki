@@ -1,1 +1,1 @@
-Welcome to the HungerGames wiki!
+#Dokumentacja kodu HungerGames
